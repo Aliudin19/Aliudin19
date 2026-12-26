@@ -1,93 +1,93 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="368"
-     viewBox="0 0 1200 368">
+     width="1200" height="260"
+     viewBox="0 0 1200 260">
 
-  <title>Ali — Independent Software Engineer</title>
+  <title>Ali — Software Engineer / Independent Builder</title>
 
   <!-- Terminal window -->
   <rect x="1" y="1"
-        width="1198" height="366"
-        rx="16"
+        width="1198" height="258"
+        rx="14"
         fill="#282828"
         stroke="#504945"
         stroke-width="2"/>
 
   <!-- Title bar -->
-  <path d="M2 58 H1198"
+  <path d="M2 48 H1198"
         stroke="#504945"
         stroke-width="1.5"/>
 
   <!-- Window controls -->
-  <circle cx="35" cy="29" r="7" fill="#cc241d"/>
-  <circle cx="62" cy="29" r="7" fill="#d79921"/>
-  <circle cx="89" cy="29" r="7" fill="#98971a"/>
+  <circle cx="35" cy="25" r="7" fill="#cc241d"/>
+  <circle cx="62" cy="25" r="7" fill="#d79921"/>
+  <circle cx="89" cy="25" r="7" fill="#98971a"/>
 
   <!-- Terminal title -->
-  <text x="600" y="35"
+  <text x="600" y="31"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
-        font-size="17"
+        font-size="16"
         fill="#a89984">
     alif@fedora: ~
   </text>
 
-  <text x="1160" y="35"
+  <text x="1155" y="31"
         text-anchor="end"
-        font-family="monospace"
+        font-family="JetBrains Mono, Consolas, monospace"
         font-size="15"
         fill="#928374">
     bash
   </text>
 
   <!-- Command -->
-  <text x="600" y="117"
+  <text x="600" y="95"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
-        font-size="20"
+        font-size="18"
         fill="#83a598">
     $ whoami
   </text>
 
   <!-- Name -->
-  <text x="600" y="181"
+  <text x="600" y="138"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
-        font-size="51"
+        font-size="38"
         font-weight="700"
         fill="#ebdbb2">
     Ali
   </text>
 
   <!-- Role -->
-  <text x="600" y="225"
+  <text x="600" y="173"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
-        font-size="22"
+        font-size="18"
         fill="#a89984">
     Software Engineer / Independent Builder
   </text>
 
   <!-- Divider -->
-  <path d="M510 254 H690"
+  <path d="M510 192 H690"
         stroke="#504945"
         stroke-width="2"/>
 
   <!-- Tagline -->
-  <text x="600" y="293"
+  <text x="600" y="222"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
-        font-size="24"
+        font-size="18"
         fill="#b8bb26">
     Build. Automate. Ship. Iterate.
   </text>
 
-  <!-- Availability indicator -->
-  <circle cx="435" cy="329"
+  <!-- Availability -->
+  <circle cx="442" cy="238"
           r="5" fill="#b8bb26"/>
 
-  <text x="450" y="335"
+  <text x="458" y="244"
         font-family="JetBrains Mono, Consolas, monospace"
-        font-size="17"
+        font-size="15"
         fill="#a89984">
     Available for remote projects
   </text>
