@@ -1,13 +1,8 @@
 <div align="center">
-  <img src="./assets/banner-gruvbox.svg" width="100%" alt="Gruvbox Banner" />
-</div>
-<div align="center">
 
-# Alif Syaifuddin
+<img src="./assets/banner-gruvbox.svg" width="100%" alt="Alif Syaifuddin — Software Engineer" />
 
-**Software Engineer · Independent Builder**
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1500&color=B8BB26&center=true&vCenter=true&width=500&lines=Build.+Automate.+Ship.;Exploring+intelligent+systems.;Turning+ideas+into+software.;Stay+curious.+Keep+building.)](https://git.io/typing-svg)
+<br />
 
 ![Location](https://img.shields.io/badge/Location-Indonesia-98971a?style=flat-square&labelColor=282828)
 ![OS](https://img.shields.io/badge/OS-Fedora_Linux-458588?style=flat-square&logo=fedora&logoColor=white&labelColor=282828)
