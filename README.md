@@ -1,4 +1,7 @@
 <div align="center">
+  <img src="./assets/banner-gruvbox.svg" width="100%" alt="Gruvbox Banner" />
+</div>
+<div align="center">
 
 # Alif Syaifuddin
 
