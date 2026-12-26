@@ -6,7 +6,9 @@
 
 ![Location](https://img.shields.io/badge/Location-Indonesia-98971a?style=flat-square&labelColor=282828)
 ![OS](https://img.shields.io/badge/OS-Fedora_Linux-458588?style=flat-square&logo=fedora&logoColor=white&labelColor=282828)
+[![Portfolio](https://img.shields.io/badge/Portfolio-98971a?style=flat-square&logo=vercel&logoColor=white)](https://alifxbentofolio.vercel.app/)
 ![Status](https://img.shields.io/badge/Status-Open_to_Projects-d79921?style=flat-square&labelColor=282828)
+
 
 </div>
 
