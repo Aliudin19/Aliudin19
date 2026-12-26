@@ -1,63 +1,95 @@
-<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1280" height="320" fill="#0B0F14"/>
-  
-  <!-- subtle grid -->
-  <g opacity="0.08">
-    <path d="M0 40H1280" stroke="#D5C4A1"/>
-    <path d="M0 80H1280" stroke="#D5C4A1"/>
-    <path d="M0 120H1280" stroke="#D5C4A1"/>
-    <path d="M0 160H1280" stroke="#D5C4A1"/>
-    <path d="M0 200H1280" stroke="#D5C4A1"/>
-    <path d="M0 240H1280" stroke="#D5C4A1"/>
-    <path d="M0 280H1280" stroke="#D5C4A1"/>
-    <path d="M80 0V320" stroke="#D5C4A1"/>
-    <path d="M240 0V320" stroke="#D5C4A1"/>
-    <path d="M400 0V320" stroke="#D5C4A1"/>
-    <path d="M560 0V320" stroke="#D5C4A1"/>
-    <path d="M720 0V320" stroke="#D5C4A1"/>
-    <path d="M880 0V320" stroke="#D5C4A1"/>
-    <path d="M1040 0V320" stroke="#D5C4A1"/>
-    <path d="M1200 0V320" stroke="#D5C4A1"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="368"
+     viewBox="0 0 1200 368">
 
-  <!-- accent lines -->
-  <rect x="80" y="70" width="5" height="180" fill="#98971A"/>
-  <rect x="95" y="70" width="2" height="180" fill="#458588"/>
+  <title>Alif Syaifuddin — Independent Software Engineer</title>
 
-  <!-- prompt -->
-  <text x="120" y="85" fill="#83A598" font-family="JetBrains Mono, monospace" font-size="20">$ whoami</text>
+  <!-- Terminal window -->
+  <rect x="1" y="1"
+        width="1198" height="366"
+        rx="16"
+        fill="#282828"
+        stroke="#504945"
+        stroke-width="2"/>
 
-  <!-- name -->
-  <text x="120" y="145" fill="#FBF1C7" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" font-weight="700">
+  <!-- Title bar -->
+  <path d="M2 58 H1198"
+        stroke="#504945"
+        stroke-width="1.5"/>
+
+  <!-- Window controls -->
+  <circle cx="35" cy="29" r="7" fill="#cc241d"/>
+  <circle cx="62" cy="29" r="7" fill="#d79921"/>
+  <circle cx="89" cy="29" r="7" fill="#98971a"/>
+
+  <!-- Terminal title -->
+  <text x="600" y="35"
+        text-anchor="middle"
+        font-family="JetBrains Mono, Consolas, monospace"
+        font-size="17"
+        fill="#a89984">
+    alif@fedora: ~
+  </text>
+
+  <text x="1160" y="35"
+        text-anchor="end"
+        font-family="monospace"
+        font-size="15"
+        fill="#928374">
+    bash
+  </text>
+
+  <!-- Command -->
+  <text x="600" y="117"
+        text-anchor="middle"
+        font-family="JetBrains Mono, Consolas, monospace"
+        font-size="20"
+        fill="#83a598">
+    $ whoami
+  </text>
+
+  <!-- Name -->
+  <text x="600" y="181"
+        text-anchor="middle"
+        font-family="JetBrains Mono, Consolas, monospace"
+        font-size="51"
+        font-weight="700"
+        fill="#ebdbb2">
     Alif Syaifuddin
   </text>
 
-  <!-- subtitle -->
-  <text x="120" y="185" fill="#D5C4A1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22">
-    Software Engineer · Independent Builder
+  <!-- Role -->
+  <text x="600" y="225"
+        text-anchor="middle"
+        font-family="JetBrains Mono, Consolas, monospace"
+        font-size="22"
+        fill="#a89984">
+    Software Engineer / Independent Builder
   </text>
 
-  <!-- tagline -->
-  <text x="120" y="230" fill="#B8BB26" font-family="JetBrains Mono, monospace" font-size="22">
+  <!-- Divider -->
+  <path d="M510 254 H690"
+        stroke="#504945"
+        stroke-width="2"/>
+
+  <!-- Tagline -->
+  <text x="600" y="293"
+        text-anchor="middle"
+        font-family="JetBrains Mono, Consolas, monospace"
+        font-size="24"
+        fill="#b8bb26">
     Build. Automate. Ship. Iterate.
   </text>
 
-  <!-- small badges -->
-  <rect x="120" y="255" rx="6" ry="6" width="120" height="28" fill="#1D2021" stroke="#3C3836"/>
-  <text x="145" y="274" fill="#FABD2F" font-family="JetBrains Mono, monospace" font-size="14">Fedora Linux</text>
+  <!-- Availability indicator -->
+  <circle cx="435" cy="329"
+          r="5" fill="#b8bb26"/>
 
-  <rect x="255" y="255" rx="6" ry="6" width="110" height="28" fill="#1D2021" stroke="#3C3836"/>
-  <text x="282" y="274" fill="#83A598" font-family="JetBrains Mono, monospace" font-size="14">GitLab + GitHub</text>
+  <text x="450" y="335"
+        font-family="JetBrains Mono, Consolas, monospace"
+        font-size="17"
+        fill="#a89984">
+    Available for remote projects
+  </text>
 
-  <rect x="380" y="255" rx="6" ry="6" width="125" height="28" fill="#1D2021" stroke="#3C3836"/>
-  <text x="410" y="274" fill="#B8BB26" font-family="JetBrains Mono, monospace" font-size="14">Open to Projects</text>
-
-  <!-- right side decorative code -->
-  <g opacity="0.9">
-    <text x="860" y="100" fill="#7C6F64" font-family="JetBrains Mono, monospace" font-size="18">developer:</text>
-    <text x="860" y="130" fill="#D5C4A1" font-family="JetBrains Mono, monospace" font-size="18">  role: software_engineer</text>
-    <text x="860" y="160" fill="#D5C4A1" font-family="JetBrains Mono, monospace" font-size="18">  focus: [ai, automation]</text>
-    <text x="860" y="190" fill="#D5C4A1" font-family="JetBrains Mono, monospace" font-size="18">  os: fedora_linux</text>
-    <text x="860" y="220" fill="#D5C4A1" font-family="JetBrains Mono, monospace" font-size="18">  status: open_to_work</text>
-  </g>
 </svg>
