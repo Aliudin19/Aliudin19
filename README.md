@@ -73,7 +73,7 @@ experiments, open source, and digital products.
 
 ### Professional GitLab Activity
 
-![GitLab Activity](./assets/gitlab-activity.webp)
+![GitLab Activity](./assets/Gitlab-snapshot.webp)
 
 *Professional contribution snapshot — December 2026.
 Repository details remain confidential.*
