@@ -24,7 +24,7 @@ ideas into useful digital products.
 
 ```yaml
 developer:
-  name: Alif Syaifuddin
+  name: Ali
   role: Independent Software Engineer
   location: Indonesia
   timezone: UTC+7
